@@ -33,8 +33,11 @@ const [state, setState] = createStore({
 export { state, setState };
 /** The host's info for a new board: replaced, not merged (the last board's would stay) */
 export const setHost = (h: HostInfo) => setState("host", reconcile(h));
-/** Some of the host's info changed (settings, the editor font, the target board…) */
-export const mergeHost = (h: Partial<HostInfo>) => setState("host", (o) => ({ ...o, ...h }));
+/** Some of the host's info changed (settings, the editor font, the target board…). Reconciled, so that only what changed notifies:
+ *  a settings broadcast that leaves a setting as it was must not rewrite a field the user is typing into */
+export const mergeHost = (h: Partial<HostInfo>) => {
+  for (const [k, v] of Object.entries(h)) setState("host", k as keyof HostInfo, reconcile(v as never));
+};
 /** A setting changed on the board, ahead of the host writing it and sending the settings back */
 export const setHostSetting = <K extends keyof Settings>(k: K, v: Settings[K]) =>
   setState("host", "settings", k, v as never);
