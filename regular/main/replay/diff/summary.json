@@ -1,0 +1,152 @@
+[
+ {
+  "name": "r01-first-card.png",
+  "status": "same",
+  "ratio": 0
+ },
+ {
+  "name": "r02-expand.png",
+  "status": "same",
+  "ratio": 0
+ },
+ {
+  "name": "r03-arrow-right.png",
+  "status": "same",
+  "ratio": 0
+ },
+ {
+  "name": "r05-section.png",
+  "status": "same",
+  "ratio": 0
+ },
+ {
+  "name": "r06-sidenote.png",
+  "status": "same",
+  "ratio": 0
+ },
+ {
+  "name": "r07-sticker.png",
+  "status": "same",
+  "ratio": 0
+ },
+ {
+  "name": "r08-new-cards.png",
+  "status": "changed",
+  "ratio": 0.0117
+ },
+ {
+  "name": "r09-menu-edges.png",
+  "status": "changed",
+  "ratio": 0.0094
+ },
+ {
+  "name": "r10-version.png",
+  "status": "same",
+  "ratio": 0
+ },
+ {
+  "name": "r11a-zoom-min.png",
+  "status": "same",
+  "ratio": 0.0025
+ },
+ {
+  "name": "r11b-zoom-fit.png",
+  "status": "changed",
+  "ratio": 0.0118
+ },
+ {
+  "name": "r11c-zoom-max.png",
+  "status": "same",
+  "ratio": 0
+ },
+ {
+  "name": "r12-undo-redo.png",
+  "status": "changed",
+  "ratio": 0.011
+ },
+ {
+  "name": "r13-reopen.png",
+  "status": "changed",
+  "ratio": 0.0051
+ },
+ {
+  "name": "r14-theme-01-warm-ink.png",
+  "status": "changed",
+  "ratio": 0.011
+ },
+ {
+  "name": "r14-theme-02-graphite.png",
+  "status": "changed",
+  "ratio": 0.0108
+ },
+ {
+  "name": "r14-theme-03-soft-light.png",
+  "status": "changed",
+  "ratio": 0.0109
+ },
+ {
+  "name": "r14-theme-04-drafting.png",
+  "status": "changed",
+  "ratio": 0.0146
+ },
+ {
+  "name": "r14-theme-05-colorful.png",
+  "status": "changed",
+  "ratio": 0.0178
+ },
+ {
+  "name": "r14-theme-06-newspaper.png",
+  "status": "changed",
+  "ratio": 0.0167
+ },
+ {
+  "name": "r14-theme-07-poster.png",
+  "status": "changed",
+  "ratio": 0.0178
+ },
+ {
+  "name": "r14-theme-08-classic.png",
+  "status": "changed",
+  "ratio": 0.0109
+ },
+ {
+  "name": "r14-theme-09-ink-wash.png",
+  "status": "changed",
+  "ratio": 0.0119
+ },
+ {
+  "name": "r14-theme-10-city.png",
+  "status": "changed",
+  "ratio": 0.0161
+ },
+ {
+  "name": "r14-themes.png",
+  "status": "changed",
+  "ratio": 0.0105
+ },
+ {
+  "name": "r15-paste-near.png",
+  "status": "changed",
+  "ratio": 0.0143
+ },
+ {
+  "name": "r16-expand-in-view.png",
+  "status": "same",
+  "ratio": 0
+ },
+ {
+  "name": "r17-popup-anchor.png",
+  "status": "same",
+  "ratio": 0
+ },
+ {
+  "name": "r18-drag-body.png",
+  "status": "changed",
+  "ratio": 0.0076
+ },
+ {
+  "name": "r19-menu-items.png",
+  "status": "same",
+  "ratio": 0
+ }
+]
